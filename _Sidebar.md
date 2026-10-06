@@ -10,4 +10,3 @@
   - [Release Process](Release-Process)
   - [Mappings Updates](Mappings-Updates)
 - [Use Cases](Use-Cases)
-- [Mapper Publication](Mapper-Publication)
