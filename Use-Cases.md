@@ -6,7 +6,7 @@ CIEL began as the shared concept dictionary of OpenMRS. Implementers start from 
 
 ## Mapping local dictionaries to standards
 
-A local term linked to CIEL reaches SNOMED CT, ICD, LOINC, RxNorm and more through CIEL's mappings. Try it at [map.openconceptlab.org](https://map.openconceptlab.org).
+A local term linked to CIEL reaches SNOMED CT, ICD, LOINC, RxNorm and more through CIEL's mappings. It's called CIEL Bridge, a whole integration suite ready to use into OCL Mapper. Try it at [map.openconceptlab.org](https://map.openconceptlab.org).
 
 ## Migrating to ICD-11
 
