@@ -25,4 +25,4 @@ CIEL endeavors to exclude any terminology considered prejudicial or discriminato
 
 ## Contact
 
-Questions or feedback: OCL Chat or the `#ocl` channel on the OpenMRS Slack.
+Questions or feedback: [ask2164@cumc.columbia.edu](mailto:ask2164@cumc.columbia.edu), OCL Chat, or the `#ocl` channel on the OpenMRS Slack.

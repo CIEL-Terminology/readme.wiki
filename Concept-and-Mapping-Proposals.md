@@ -2,7 +2,17 @@
 
 Anyone can propose a new concept, a change to an existing one, or a new mapping.
 
-> **Status:** the official submission channel is being defined. This page will link to it as soon as it is available.
+## How to send a proposal
+
+**Today:** email the CIEL Director, **Dr. Andrew Kanter**, at [ask2164@cumc.columbia.edu](mailto:ask2164@cumc.columbia.edu), with the details listed below. You can also open an issue in this repository.
+
+**Coming soon: Concept Proposals in OCL.** Open Concept Lab is building a built-in feature ([ocl_issues#2434](https://github.com/OpenConceptLab/ocl_issues/issues/2434)) that will let signed-in users:
+
+- propose new concepts directly to a source such as CIEL;
+- follow the status of their own proposals;
+- let source administrators review, approve or reject each proposal.
+
+It is not available yet. This page will point to it when it is released.
 
 ## What to include
 
@@ -28,4 +38,4 @@ Anyone can propose a new concept, a change to an existing one, or a new mapping.
 2. Accepted proposals pass the [Quality Assurance](Quality-Assurance) checks.
 3. They are included in the next monthly release. See [Release Process](Release-Process).
 
-CIEL excludes terminology that is prejudicial or discriminatory. Terms in common medical use or required by governments may be kept for historical purposes, but new terms are critically evaluated. See [Governance](Governance).
+CIEL excludes terminology that is prejudicial or discriminatory. See [Governance](Governance).
