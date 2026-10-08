@@ -1,8 +1,10 @@
 **[Home](Home)**
 
 - [Introduction](Introduction)
+- [Content](Content)
 - [How to Use](How-to-Use)
   - [Locales](Locales)
+  - [Using FHIR](Using-FHIR)
 - [Contributing](Concept-and-Mapping-Proposals)
   - [Proposals](Concept-and-Mapping-Proposals)
 - [Governance](Governance)
@@ -10,3 +12,4 @@
   - [Release Process](Release-Process)
   - [Mappings Updates](Mappings-Updates)
 - [Use Cases](Use-Cases)
+- [Mapper Publication](Mapper-Publication)

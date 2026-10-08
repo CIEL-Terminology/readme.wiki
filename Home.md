@@ -5,8 +5,10 @@ The **Columbia International eHealth Laboratory (CIEL) Terminology** is an open 
 ## Contents
 
 - [Introduction](Introduction): where CIEL comes from
+- [Content](Content): sources and ready-made collections
 - **How to use**
   - [Locales](Locales): language support and fallback
+  - [Using FHIR](Using-FHIR): CIEL through the OCL FHIR API
 - **Contributing**
   - [Concept and Mapping Proposals](Concept-and-Mapping-Proposals)
 - **Governance**
