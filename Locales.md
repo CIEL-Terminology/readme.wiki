@@ -2,6 +2,8 @@
 
 CIEL supports **23 locales**, some fully and some partially. Support is measured as the share of active concepts whose Fully Specified Name is translated into the locale.
 
+
+
 ## Fully supported (more than 95%)
 
 | Locale | Language | Coverage |

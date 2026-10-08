@@ -1,14 +1,10 @@
 # Content
 
-CIEL content lives in the **CIEL organization** on [Open Concept Lab](https://app.v3.openconceptlab.org/#/orgs/CIEL/). It has two kinds of resources: **sources** (code systems) and **collections** (value sets). Both are available through the OCL API and the [OCL FHIR API](Using-FHIR).
+CIEL content lives in the **CIEL organization** on [Open Concept Lab](https://app.v3.openconceptlab.org/#/orgs/CIEL/). It has two kinds of resources: the **CIEL source** (a code system) and **collections** (value sets). Both are available through the OCL API and the [OCL FHIR API](Using-FHIR).
 
-## Sources (Code Systems)
+## Source (Code System)
 
-| Source | What it is |
-|---|---|
-| **CIEL** | The main terminology: 55,545 active concepts and 333,362 active mappings, in 23 locales. See [Locales](Locales). |
-| SNOMED-UK, SNOMED-MVP | SNOMED CT extension namespaces kept for reference. They hold no active concepts. |
-| GenEpioTest | A small test source. Not for production use. |
+**CIEL** is the main terminology: 55,545 active concepts and 333,362 active mappings, in 23 locales. See [Locales](Locales).
 
 ## Collections (Value Sets)
 
