@@ -1,6 +1,6 @@
 # Mappings Updates
 
-A **mapping** links a CIEL concept to a code in another terminology (SNOMED CT, ICD-10, ICD-11, RxNorm, ATC, LOINC, CVX and others). CIEL currently has ![mappings](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fmappings) and uses several relationship types.
+A **mapping** links a CIEL concept to a code in another terminology (SNOMED CT, ICD-10, ICD-11, RxNorm, ATC, LOINC, CVX and others). CIEL currently has <img align="absmiddle" alt="mappings" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fmappings"> and uses several relationship types.
 
 ## Relationship types
 

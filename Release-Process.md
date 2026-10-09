@@ -1,6 +1,6 @@
 # Release Process
 
-CIEL is released **monthly**. Each release is a numbered version on [OCL](https://app.v3.openconceptlab.org/#/orgs/CIEL/), named by date, The latest is ![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fversion).
+CIEL is released **monthly**. Each release is a numbered version on [OCL](https://app.v3.openconceptlab.org/#/orgs/CIEL/), named by date, The latest is <img align="absmiddle" alt="version" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fversion">.
 
 ## Steps
 

@@ -4,7 +4,7 @@ CIEL content lives in the **CIEL organization** on [Open Concept Lab](https://ap
 
 ## Source (Code System)
 
-**CIEL** is the main terminology. ![concepts](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fconcepts) ![mappings](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fmappings) ![locales](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Flocales)
+**CIEL** is the main terminology. <img align="absmiddle" alt="concepts" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fconcepts"> <img align="absmiddle" alt="mappings" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fmappings"> <img align="absmiddle" alt="locales" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Flocales">
 
 See [Locales](Locales).
 
@@ -28,4 +28,4 @@ Starter sets are versioned, so you can pin a version and upgrade when you choose
 
 Need a new starter set? See [Concept and Mapping Proposals](Concept-and-Mapping-Proposals).
 
-![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fupdated)
+<img align="absmiddle" alt="updated" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fupdated">
