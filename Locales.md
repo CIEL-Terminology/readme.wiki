@@ -1,24 +1,18 @@
 # Locales
 
-CIEL supports **23 locales**, some fully and some partially. Support is measured as the share of active concepts whose Fully Specified Name is translated into the locale.
+CIEL supports many locales, some fully and some partially. ![locales](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Flocales) ![locales-full](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Flocales-full)
+
+Support is measured as the share of active concepts whose Fully Specified Name is translated into the locale. A locale is **fully supported** above 95%.
+
+## Coverage
+
+Locales above 50% coverage:
 
 ![Locale coverage](https://raw.githubusercontent.com/CIEL-Terminology/readme/main/assets/locales.svg)
 
-## Fully supported (more than 95%)
+![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fupdated)
 
-| Locale | Language | Coverage |
-|---|---|---|
-| `en` | English | 100% |
-| `es` | Spanish | 100% |
-| `fr` | French | 100% |
-| `ru` | Russian | 99.7% |
-| `pt` | Portuguese | 98.2% |
-
-## Partially supported
-
-Examples: `nl` Dutch (21%), `pt_BR` Brazilian Portuguese (11.6%), `vi` Vietnamese (6.7%), `ht` Haitian Creole (3.4%), `sw` Swahili (0.4%). Other locales have minimal coverage. Coverage grows with each release.
-
-_Coverage from the HEAD version, October 2026. Current numbers are in the [CIEL Lab](https://ciellab.filipelopes.med.br/) and on [OCL](https://app.v3.openconceptlab.org/#/orgs/CIEL/)._
+Coverage for any other locale is available on [OCL](https://app.v3.openconceptlab.org/#/orgs/CIEL/) and grows with each release.
 
 ## How to use locales
 
@@ -32,6 +26,8 @@ pt_BR  →  pt  →  en
 2. If a concept has no name there, fall back to the language root, `pt`.
 3. If that is also missing, fall back to `en`.
 
-`en` always has **100% coverage**, so every concept always has a name.
+Current coverage of this example: ![pt_BR](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Flocale%2Fpt_BR) ![pt](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Flocale%2Fpt) ![en](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Flocale%2Fen)
+
+`en` always has **full coverage**, so every concept always has a name.
 
 Locale codes are written one way only: `pt_BR`, not `pt-BR` or `pt_br`.

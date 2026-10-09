@@ -18,7 +18,7 @@ This exposed a problem that went beyond software:
 
 The answer was a shared layer between what the clinician wants to record and the standards needed to exchange its meaning. That is the **CIEL Concept Dictionary**: concepts written for clinical use, with relationships to reference terminologies. Instead of each organization rebuilding its own dictionary, implementations start from a common, already mapped core.
 
-After MVP ended in 2015, CIEL focused on the OpenMRS community, expanding the multilingual, multinational dictionary to the world. It took requests from implementers such as Partners in Health, iTECH and Médecins Sans Frontières, and published a release every month. The dictionary is now used by more than 350 users in more than 45 countries.
+After MVP ended in 2015, CIEL focused on the OpenMRS community, expanding the multilingual, multinational dictionary to the world. It took requests from implementers such as Partners in Health, iTECH and Médecins Sans Frontières, and published a release every month. The dictionary is now used by implementations in dozens of countries.
 
 ## Three needs, one terminology
 

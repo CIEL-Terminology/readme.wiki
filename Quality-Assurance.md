@@ -4,7 +4,7 @@ Quality Assurance (QA) keeps CIEL consistent, traceable and trustworthy as it gr
 
 ## What is checked
 
-About thirty automated checks run over every concept, grouped in three areas.
+Automated checks run over every concept, grouped in three areas.
 
 **Names and descriptions**
 - Each concept has exactly one active Fully Specified Name per locale, and no more than one preferred name.

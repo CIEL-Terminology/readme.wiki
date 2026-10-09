@@ -4,16 +4,20 @@ CIEL content lives in the **CIEL organization** on [Open Concept Lab](https://ap
 
 ## Source (Code System)
 
-**CIEL** is the main terminology: 55,545 active concepts and 333,362 active mappings, in 23 locales. See [Locales](Locales).
+**CIEL** is the main terminology. ![concepts](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fconcepts) ![mappings](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fmappings) ![locales](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Flocales)
+
+See [Locales](Locales).
 
 ## Collections (Value Sets)
 
 Ready-made subsets of CIEL that can be imported into your own dictionary or used directly.
 
-| Collection | Concepts | Mappings | Description |
-|---|---|---|---|
-| **COVID-19 Starter Set** | 548 | 2,306 | Concepts for COVID-19 care and reporting |
-| **Monkeypox starter set** | 104 | 379 | Concepts for mpox care and reporting |
+| Collection | Description |
+|---|---|
+| **COVID-19 Starter Set** | Concepts for COVID-19 care and reporting |
+| **Monkeypox starter set** | Concepts for mpox care and reporting |
+
+Concept and mapping counts for each collection are on its page in [OCL](https://app.v3.openconceptlab.org/#/orgs/CIEL/collections/).
 
 Starter sets are versioned, so you can pin a version and upgrade when you choose.
 
@@ -24,4 +28,4 @@ Starter sets are versioned, so you can pin a version and upgrade when you choose
 
 Need a new starter set? See [Concept and Mapping Proposals](Concept-and-Mapping-Proposals).
 
-_Counts from the HEAD versions, October 2026._
+![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fciellab.filipelopes.med.br%2Fapi%2Fv2%2Fstats%2Fbadges%2Fupdated)
