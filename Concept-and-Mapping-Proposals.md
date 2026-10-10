@@ -22,6 +22,7 @@ It is not available yet. This page will point to it when it is released.
 - Why it is needed (clinical or program use case)
 - Existing codes in other terminologies, if known
 - Names in other languages, if available
+- Is it similar to any existing CIEL concept?
 
 **Change to an existing concept**
 - The concept ID or name
