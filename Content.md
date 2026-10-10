@@ -23,7 +23,7 @@ Starter sets are versioned, so you can pin a version and upgrade when you choose
 
 ## How to use them
 
-- **Import into your dictionary:** add a collection's concepts to your own source in OCL, or to OpenMRS through the OCL module.
+- **Import into your dictionary:** add a collection's concepts to your own source in OCL, or to OpenMRS through the OCL module. You can also use legacy files which are designed to overwrite the concept tables in your OpenMRS implementation. These are available as external exports on the version page.
 - **Use directly:** read a collection as a FHIR ValueSet and a source as a FHIR CodeSystem. See [Using FHIR](Using-FHIR).
 
 Need a new starter set? See [Concept and Mapping Proposals](Concept-and-Mapping-Proposals).
